@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+div form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  gap: 1rem;
+  margin: 10px;
+}
+
+input {
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
+button {
+  background-color: aqua;
+  border-radius: 4px;
+  padding: 7px 12px;
+}
+
+.cards {
+  height: 220px;
+  width: 260px;
+  background-color: azure;
+  border: 2px solid black;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+
+}
+.container{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
